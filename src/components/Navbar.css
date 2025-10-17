@@ -1,0 +1,33 @@
+.navbar {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 2px;
+}
+

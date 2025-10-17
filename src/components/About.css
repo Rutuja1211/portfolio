@@ -1,0 +1,56 @@
+.about-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+.about-container h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.about-container h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+/* Single-column layout for interests */
+.interests {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* space between items */
+  align-items: center;
+}
+
+.interest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.interest img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.interest img:hover {
+  transform: scale(1.1);
+}
+
+.interest p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}

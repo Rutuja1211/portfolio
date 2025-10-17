@@ -1,13 +1,90 @@
+/* Global styles */
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #fef9f6); /* Soft pastel gradient */
+  color: #2d2a32;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Container for each section */
+section {
+  padding: 50px 20px;
+  margin: 20px auto;
+  max-width: 1000px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85); /* Slightly transparent white */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
 }
+
+/* Section titles */
+h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #4b0082; /* Deep purple for headings */
+}
+
+/* Buttons (for skills, resume, LinkedIn, GitHub) */
+button {
+  background: linear-gradient(90deg, #f0abfc, #d8b4fe);
+  border: none;
+  border-radius: 10px;
+  color: #3b0764;
+  padding: 10px 22px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+  margin: 0 10px;
+  box-shadow: 0 0 10px rgba(216, 180, 254, 0.5);
+}
+
+button:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #c084fc, #e879f9);
+  box-shadow: 0 0 20px rgba(192, 132, 252, 0.6);
+  color: white;
+}
+
+/* Links inside buttons */
+a {
+  text-decoration: none;
+}
+
+/* Navbar style */
+nav {
+  background: linear-gradient(135deg, #c4b5fd, #e0e7ff);
+  padding: 15px 50px;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-around;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #3b0764;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #7c3aed;
+  transform: scale(1.1);
+}
+
+/* About / Education & Skills card style */
+.about-style, .education-style {
+  background: linear-gradient(135deg, #f5f3ff, #fdf2f8);
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
